@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Insights | Data Management Training and Insights (sample)</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+ <div class="title">Data Management Training &amp; Insights<small>Sample by Richa Dwivedi</small></div>
+ <nav class="tabs" aria-label="Main">
+  <a href="index.html">Home</a><a href="training.html">Training path</a><a href="insights.html" aria-current="page">Insights</a>
+ </nav>
+</div></header>
+
+<main class="wrap" id="main">
+ <h1>Insights</h1>
+ <p class="lead">Five steps from the numbers to a decision. Tap Next.</p>
+
+ <section class="card" aria-label="Story">
+  <div class="seg" role="group" aria-label="Measure">
+   <button type="button" data-m="training" aria-pressed="true">Training</button>
+   <button type="button" data-m="attestation" aria-pressed="false">Attestations</button>
+  </div>
+  <p class="stepno" id="stepNo"></p>
+  <div class="bar" aria-hidden="true"><i id="stepBar"></i></div>
+  <div id="stage" aria-live="polite"></div>
+  <div class="steps">
+   <button type="button" class="btn ghost" id="back">Back</button>
+   <button type="button" class="btn" id="next">Next</button>
+  </div>
+ </section>
+
+ <section class="card" aria-labelledby="needsH">
+  <h2 id="needsH">What people say they need</h2>
+  <p class="mute">Answers from the Training path questionnaire. Sample responses, plus yours if you completed it on this device.</p>
+  <label class="fl" for="np">Role</label>
+  <select id="np"></select>
+  <div id="needs"></div>
+  <p id="needsNote" class="cap"></p>
+ </section>
+
+ <details class="assume">
+  <summary>Assumptions</summary>
+  <ul>
+   <li>The 90% target, the roles and the reasons shown are examples.</li>
+   <li>All numbers are synthetic, produced by a script with a fixed seed.</li>
+   <li>The recommendation is illustrative. In real life I would confirm it with the people involved.</li>
+  </ul>
+ </details>
+</main>
+<footer class="foot">Sample by Richa Dwivedi. Synthetic data only.</footer>
+
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/util.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/insights.js"></script>
+</body>
+</html>
