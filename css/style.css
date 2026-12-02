@@ -98,3 +98,5 @@ svg.line .gl{stroke:var(--line)}
  .card,.todo{box-shadow:none}
 }
 
+
+.eyebrow{margin:22px 0 -4px;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}

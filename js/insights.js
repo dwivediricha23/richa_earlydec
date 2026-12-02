@@ -124,8 +124,8 @@
     rows.sort(function (a, b) { return b.value - a.value; });
     rows[0].cls = "low";
     Ch.hbars(needsEl, rows, { stack: true, max: 100 });
-    noteEl.textContent = "Share of " + C.personas[pk].name + " respondents who are new to each topic (" + total + " responses" + (mine ? ", including yours" : "") + "). Biggest gap: " +
-      rows[0].label + " (" + rows[0].value + "%). " + (mine ? "" : "Complete the Training path for this role to add your own answers.");
+    noteEl.textContent = "Share of " + C.personas[pk].name + " respondents who are new to each topic (" + total + " responses" + (mine ? ", including those submitted on this device" : "") + "). Biggest gap: " +
+      rows[0].label + " (" + rows[0].value + "%).";
   }
   sel.onchange = renderNeeds;
 

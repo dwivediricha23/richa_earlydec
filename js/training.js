@@ -91,7 +91,7 @@
       section("opt", "Optional refresher", "opt", "You said you are confident here.", L.opt) +
       '<p class="mute">Attestation: a periodic confirmation that you still hold your role. Your answers stay in this browser.</p>' +
       '<div class="steps noprint"><button type="button" class="btn ghost" id="redo">Change my answers</button><button type="button" class="btn ghost" id="print">Print or save</button></div>' +
-      '<div class="steps noprint"><button type="button" class="btn ghost" id="reset">Start over</button><a class="btn" href="insights.html">See insights</a></div>';
+      '<div class="steps noprint"><button type="button" class="btn ghost" id="reset">Start over</button><a class="btn" href="index.html">Back to home</a></div>';
     app.innerHTML = h;
 
     function progress() {

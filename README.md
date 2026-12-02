@@ -3,7 +3,7 @@
 A small, mobile-friendly web app with two parts:
 
 - **Training path.** Choose a role, answer four short questions, and get a personalised training checklist.
-- **Insights.** A five-step walkthrough from completion figures to a recommendation, plus a chart that summarises questionnaire responses.
+- **Insights (for leadership).** A five-step walkthrough from completion figures to a recommendation, plus a chart that summarises questionnaire responses.
 
 Roles, questions, targets and figures are examples. All data is synthetic.
 
